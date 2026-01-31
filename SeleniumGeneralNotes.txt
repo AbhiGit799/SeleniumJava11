@@ -1,0 +1,90 @@
+Section 32 Selenium 4 Chrome Dev Tools Protocol (CDP) Integration Concepts
+============================================================================
+
+https://rahulshettyacademy.com/dropdownsPractise/
+
+https://rahulshettyacademy.com/angularpractice/
+
+https://rahulshettyacademy.com/AutomationPractice/
+
+https://rahulshettyacademy.com/seleniumPractise/#/
+
+https://the-internet.herokuapp.com/ --> Dynamic Loading
+
+https://the-internet.herokuapp.com/dynamic_loading/1
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+
+https://rahulshettyacademy.com/loginpagePractise/
+
+https://jqueryui.com/droppable/
+
+https://rahulshettyacademy.com/AutomationPractice/ <--
+
+https://rahulshettyacademy.com/seleniumPractise/#/offers
+
+
+https://rahulshettyacademy.com/angularAppdemo
+
+https://chromedevtools.github.io/devtools-protocol/
+
+https://earth.google.com/web/
+
+
+httpbin.org/basic-auth/foo/bar
+Username = foo
+password = bar
+
+============================================================================================================================
+
+The Chrome DevTools Protocol (CDP) is a powerful API for communicating with
+Chromium-based browsers (Chrome, Edge) to inspect, debug, profile, and control
+them programmatically, forming the foundation for the built-in DevTools and
+enabling tools like Puppeteer and Selenium for automation, testing, and scraping.
+It allows developers to send commands (e.g., to add CSS rules, control network,
+execute JavaScript) and receive real-time events, offering deep control over
+browser state and behavior, though commands and domains can change between
+browser versions.
+
+
+Key Functions & Uses:
+Debugging & Profiling: Instrument, inspect, and profile browser performance, memory, and JavaScript execution.
+Automation: Control browser actions for web scraping, testing, and automated workflows.
+Browser Control: Intercept network requests, modify page content on the fly, control geolocation, and execute code.
+Extension Development: Power advanced features in Chrome extensions.
+
+
+
+Chromium Driver class has predefined methods to access the DEV TOOLS.
+
+Chrome Driver and Edge Driver are inherited from Chromium Driver. So, we can access to
+DevTools with Chrome and edge browsers.
+
+245
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
